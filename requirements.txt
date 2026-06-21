@@ -1,0 +1,6 @@
+customtkinter
+mss
+opencv-python
+pytesseract
+Pillow
+numpy
